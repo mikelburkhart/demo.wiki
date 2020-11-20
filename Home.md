@@ -1,5 +1,5 @@
 Welcome to the demo wiki!
 
-[traveler.setup:](traveler.setup:)
+[traveler.setup:](http://traveler.setup:)
 
 [yahoo](www.yahoo.com)
